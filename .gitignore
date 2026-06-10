@@ -1,0 +1,12 @@
+7343_informe.docx
+generar_informe.py
+_crear_nb.py
+_generar_graficos.py
+_eval_results.json
+Tarea_3_Aprendizaje_por_Refuerzo.pdf
+*.pdf
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+.DS_Store
